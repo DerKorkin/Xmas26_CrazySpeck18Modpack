@@ -3,13 +3,13 @@ type = fancymenu_layout
 layout-meta {
   identifier = bettertitle
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1785156190753
+  last_edited_time = 1794758162818
   is_enabled = true
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:60074320-b768-42a3-9ce1-dafc8c923cc7-1785156027758] = [groups:][instances:]
+  [loading_requirement_container_meta:ba2f6350-3641-4c5f-af1a-8eb5fd0c5c8f-1794758151061] = [groups:][instances:]
 }
 
 menu_background {
@@ -60,8 +60,8 @@ menu_background {
 }
 
 menu_background {
-  instance_identifier = 8d2b9494-13f1-4753-b8c5-b9fe819b3ace-1784667538658
-  background_type = video_mcef
+  instance_identifier = 7c38d004-78d9-4277-ab40-1168821c7b6e-1794757253595
+  background_type = video_rinku
   show_background = false
   loop = false
   volume = 1.0
@@ -127,13 +127,6 @@ menu_background {
   mouse_position_requires_hold = false
   opacity_multiplier = 1.0
   show_compile_errors = true
-}
-
-menu_background {
-  instance_identifier = 77cd2fb4-71f7-47e9-b9b9-030db22b80db-1784667538658
-  background_type = drippy_color_background
-  show_background = false
-  color = #FD5757FF
 }
 
 decoration_overlay {
@@ -351,7 +344,7 @@ layout_action_executable_blocks {
 
 element {
   interactable = true
-  source =   %n% {"placeholder":"loadedmods"} Mods geladen%n% Spielername: {"placeholder":"playername"}%n% Minecraft {"placeholder":"mcversion"}%n% {"placeholder":"loadername"} {"placeholder":"loaderver"}%n% Java {"placeholder":"javaver"} %n% Betriebssystem: {"placeholder":"osname"}%n% CPU: {"placeholder":"cpuinfo"}%n% GPU: {"placeholder":"gpuinfo"}%n%
+  source =   %n% {"placeholder":"loadedmods"} Mods geladen%n% Spielername: {"placeholder":"playername"}%n% Modpack Version: {"placeholder":"json","values":{"source":"PackVers.json","json_path":"$.version"}}%n% Minecraft {"placeholder":"mcversion"}%n% {"placeholder":"loadername"} {"placeholder":"loaderver"}%n% Java {"placeholder":"javaver"} %n% Betriebssystem: {"placeholder":"osname"}%n% CPU: {"placeholder":"cpuinfo"}%n% GPU: {"placeholder":"gpuinfo"}%n%
   source_mode = direct
   shadow = true
   enable_scrolling = false
@@ -383,15 +376,15 @@ element {
   auto_sizing = false
   auto_sizing_base_screen_width = 2560
   auto_sizing_base_screen_height = 1380
-  auto_sizing_base_gui_scale = 0
-  auto_sizing_base_gui_width = 0
-  auto_sizing_base_gui_height = 0
+  auto_sizing_base_gui_scale = 4
+  auto_sizing_base_gui_width = 640
+  auto_sizing_base_gui_height = 345
   sticky_anchor = false
   anchor_point = bottom-left
   x = 2
-  y = -77
+  y = -84
   width = 249
-  height = 74
+  height = 81
   stay_on_screen = true
   element_loading_requirement_container_identifier = 3f6bb263-d512-4f32-a6ee-742f2bf076e6-1784722307912
   [loading_requirement_container_meta:3f6bb263-d512-4f32-a6ee-742f2bf076e6-1784722307912] = [groups:][instances:]
