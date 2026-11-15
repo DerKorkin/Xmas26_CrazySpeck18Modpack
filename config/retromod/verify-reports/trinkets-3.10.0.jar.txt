@@ -1,0 +1,115 @@
+Retromod transform check
+
+Mod:     trinkets-3.10.0.jar
+Target:  MC 1.21.1
+Time:    2026-10-12 22:00:58
+Result:  needs review
+
+Found 102 issue(s):
+
+Missing Classes
+  - net.minecraft.class_310 not found in MC 1.21.1
+  - net.minecraft.class_898 not found in MC 1.21.1
+  - net.minecraft.class_922 not found in MC 1.21.1
+  - net.minecraft.class_572 not found in MC 1.21.1
+  - net.minecraft.class_742 not found in MC 1.21.1
+  - net.minecraft.class_7833 not found in MC 1.21.1
+  - net.minecraft.class_591 not found in MC 1.21.1
+  - net.minecraft.class_630 not found in MC 1.21.1
+  - net.minecraft.class_4587 not found in MC 1.21.1
+  - net.minecraft.class_1799 not found in MC 1.21.1
+  - net.minecraft.class_1657 not found in MC 1.21.1
+  - net.minecraft.class_1661 not found in MC 1.21.1
+  - net.minecraft.class_1309 not found in MC 1.21.1
+  - net.minecraft.class_1322 not found in MC 1.21.1
+  - net.minecraft.class_2371 not found in MC 1.21.1
+  - net.minecraft.class_2487 not found in MC 1.21.1
+  - net.minecraft.class_2499 not found in MC 1.21.1
+  - net.minecraft.class_9129 not found in MC 1.21.1
+  - net.minecraft.class_3545 not found in MC 1.21.1
+  - net.minecraft.class_6880 not found in MC 1.21.1
+  - net.minecraft.class_1320 not found in MC 1.21.1
+  - net.minecraft.class_2960 not found in MC 1.21.1
+  - net.minecraft.class_2561 not found in MC 1.21.1
+  - net.minecraft.class_2519 not found in MC 1.21.1
+  - net.minecraft.class_2520 not found in MC 1.21.1
+  - net.minecraft.class_9701 not found in MC 1.21.1
+  - net.minecraft.class_1890 not found in MC 1.21.1
+  - net.minecraft.class_5151 not found in MC 1.21.1
+  - net.minecraft.class_1263 not found in MC 1.21.1
+  - net.minecraft.class_1262 not found in MC 1.21.1
+  - net.minecraft.class_1322$class_1323 not found in MC 1.21.1
+  - net.minecraft.class_1792 not found in MC 1.21.1
+  - net.minecraft.class_1937 not found in MC 1.21.1
+  - net.minecraft.class_1271 not found in MC 1.21.1
+  - net.minecraft.class_5712 not found in MC 1.21.1
+  - net.minecraft.class_3414 not found in MC 1.21.1
+  - net.minecraft.class_3222 not found in MC 1.21.1
+  - net.minecraft.class_1299 not found in MC 1.21.1
+  - net.minecraft.class_1297 not found in MC 1.21.1
+  - net.minecraft.class_1887$class_9427 not found in MC 1.21.1
+  - net.minecraft.class_7924 not found in MC 1.21.1
+  - net.minecraft.class_6862 not found in MC 1.21.1
+  - net.minecraft.class_7923 not found in MC 1.21.1
+  - net.minecraft.class_2378 not found in MC 1.21.1
+  - net.minecraft.class_9135 not found in MC 1.21.1
+  - net.minecraft.class_9139 not found in MC 1.21.1
+  - net.minecraft.class_9331 not found in MC 1.21.1
+  - net.minecraft.class_9331$class_9332 not found in MC 1.21.1
+  - dev.emi.emi.api.EmiPlugin not found in MC 1.21.1
+  - dev.emi.emi.api.EmiRegistry not found in MC 1.21.1
+  - net.minecraft.class_768 not found in MC 1.21.1
+  - dev.emi.emi.api.widget.Bounds not found in MC 1.21.1
+  - net.minecraft.class_481 not found in MC 1.21.1
+  - me.shedaniel.rei.api.client.plugins.REIClientPlugin not found in MC 1.21.1
+  - me.shedaniel.rei.api.client.registry.screen.ExclusionZones not found in MC 1.21.1
+  - net.minecraft.class_437 not found in MC 1.21.1
+  - net.minecraft.class_481$class_484 not found in MC 1.21.1
+  - net.minecraft.class_4080 not found in MC 1.21.1
+  - net.minecraft.class_3300 not found in MC 1.21.1
+  - net.minecraft.class_3298 not found in MC 1.21.1
+  - net.minecraft.class_3518 not found in MC 1.21.1
+  - net.minecraft.class_7922 not found in MC 1.21.1
+  - net.minecraft.class_2724 not found in MC 1.21.1
+  - net.minecraft.class_746 not found in MC 1.21.1
+  - net.minecraft.class_485 not found in MC 1.21.1
+  - net.minecraft.class_1761 not found in MC 1.21.1
+  - net.minecraft.class_1761$class_7916 not found in MC 1.21.1
+  - net.minecraft.class_1723 not found in MC 1.21.1
+  - net.minecraft.class_1735 not found in MC 1.21.1
+  - net.minecraft.class_481$class_483 not found in MC 1.21.1
+  - net.minecraft.class_1208 not found in MC 1.21.1
+  - net.minecraft.class_9334 not found in MC 1.21.1
+  - net.minecraft.class_9304 not found in MC 1.21.1
+  - net.minecraft.class_1887 not found in MC 1.21.1
+  - net.minecraft.class_9323 not found in MC 1.21.1
+  - net.minecraft.class_9274 not found in MC 1.21.1
+  - net.minecraft.class_9699 not found in MC 1.21.1
+  - net.minecraft.class_1890$class_9702 not found in MC 1.21.1
+  - net.minecraft.class_490 not found in MC 1.21.1
+  - net.minecraft.class_332 not found in MC 1.21.1
+  - net.minecraft.class_518 not found in MC 1.21.1
+  - net.minecraft.class_507 not found in MC 1.21.1
+  - net.minecraft.class_5134 not found in MC 1.21.1
+  - net.minecraft.class_9285 not found in MC 1.21.1
+  - net.minecraft.class_124 not found in MC 1.21.1
+  - net.minecraft.class_5250 not found in MC 1.21.1
+  - net.minecraft.class_3489 not found in MC 1.21.1
+  - net.minecraft.class_1928 not found in MC 1.21.1
+  - net.minecraft.class_5131 not found in MC 1.21.1
+  - net.minecraft.class_1324 not found in MC 1.21.1
+  - net.minecraft.class_1703 not found in MC 1.21.1
+  - net.minecraft.class_8710 not found in MC 1.21.1
+  - net.minecraft.class_3887 not found in MC 1.21.1
+  - net.minecraft.class_638 not found in MC 1.21.1
+  - net.minecraft.class_3264 not found in MC 1.21.1
+  - net.minecraft.class_2168 not found in MC 1.21.1
+  - net.minecraft.class_2290 not found in MC 1.21.1
+  - net.minecraft.class_2170 not found in MC 1.21.1
+  - net.minecraft.class_2287 not found in MC 1.21.1
+  - net.minecraft.class_3324 not found in MC 1.21.1
+  - net.minecraft.class_8710$class_9154 not found in MC 1.21.1
+
+Missing Methods
+  - net.minecraft.server.MinecraftServer.method_3760() not found in MC 1.21.1
+

@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"luckytntmod:fluorine_tnt"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create:brass_ingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_sa:brass_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"anything:stone_sword"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

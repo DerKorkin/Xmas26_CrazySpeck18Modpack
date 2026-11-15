@@ -1,0 +1,18 @@
+{
+	"girls": {
+		"renderOwnerShip": true
+	},
+	"player": {
+		"penisShaftColor": 16107173,
+		"penisHeadColor": 16099241
+	},
+	"morph": {
+		"immersiveFirstPerson": true
+	},
+	"keybinds": {
+		"holdThrust": true
+	},
+	"miscellaneous": {
+		"disclaimerAcknowledged": false
+	}
+}

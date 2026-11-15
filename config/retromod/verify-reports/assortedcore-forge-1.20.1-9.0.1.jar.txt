@@ -1,0 +1,61 @@
+Retromod transform check
+
+Mod:     assortedcore-forge-1.20.1-9.0.1.jar
+Target:  MC 1.21.1
+Time:    2026-10-12 21:56:26
+Result:  needs review
+
+Found 46 issue(s):
+
+Missing Classes
+  - com.grim3212.assorted.lib.platform.Services not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IPlatformHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.IRegistryObject not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.ILoaderRegistry not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IPlatformHelper$ToolType not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeWorldGenProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.ClientServices not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.locking.StorageUtil not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.IInventoryBlockEntity not found in MC 1.21.1
+  - net.minecraft.world.inventory.RecipeHolder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.IPlatformInventoryStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IInventoryHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.RegistryProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.creative.CreativeTabItems not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.impl.ItemStackStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.slot.SlotStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.IItemStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IWorldGenHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.ConfigurationType not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IConfigHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.IConfigurationBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockLootProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.conditions.ConditionalRecipeProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Items not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibWorldGenProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.inventory.ForgePlatformInventoryStorageHandlerSided not found in MC 1.21.1
+
+Missing Methods
+  - net.minecraft.world.item.crafting.Ingredient.fromNetwork() not found in MC 1.21.1
+  - net.minecraft.world.item.crafting.Ingredient.fromJson() not found in MC 1.21.1
+  - net.minecraft.world.item.crafting.Ingredient.toNetwork() not found in MC 1.21.1
+  - net.minecraft.world.item.crafting.Ingredient.toJson() not found in MC 1.21.1
+  - net.minecraft.world.item.crafting.ShapedRecipe.itemStackFromJson() not found in MC 1.21.1
+  - net.minecraft.network.FriendlyByteBuf.readItem() not found in MC 1.21.1
+  - net.minecraft.network.FriendlyByteBuf.writeItem() not found in MC 1.21.1
+  - net.minecraft.world.item.ItemStack.hurt() not found in MC 1.21.1
+  - net.minecraft.world.item.ItemStack.isSameItemSameTags() not found in MC 1.21.1
+  - net.minecraft.advancements.Advancement$Builder.serializeToJson() not found in MC 1.21.1
+  - net.minecraft.advancements.Advancement$Builder.getCriteria() not found in MC 1.21.1
+  - net.minecraft.world.item.crafting.Recipe.getId() not found in MC 1.21.1
+  - net.minecraft.network.chat.Component$Serializer.fromJson() not found in MC 1.21.1
+  - net.minecraft.network.chat.Component$Serializer.toJson() not found in MC 1.21.1
+
+Missing Constructors
+  - net.minecraft.data.loot.LootTableProvider.<init> with 3 params not found in MC 1.21.1
+

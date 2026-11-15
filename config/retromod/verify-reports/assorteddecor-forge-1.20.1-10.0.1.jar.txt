@@ -1,0 +1,112 @@
+Retromod transform check
+
+Mod:     assorteddecor-forge-1.20.1-10.0.1.jar
+Target:  MC 1.21.1
+Time:    2026-10-12 21:56:37
+Result:  needs review
+
+Found 97 issue(s):
+
+Missing Classes
+  - com.grim3212.assorted.lib.core.block.IBlockExtraProperties not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.IBlockSoundType not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.IBlockLightEmission not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.IBlockCanHarvest not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.IBlockCloneStack not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.effects.IBlockLandingEffects not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.effects.IBlockRunningEffects not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.effects.IBlockEffectSupplier not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.Services not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IPlatformHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.ILevelPropertyAccessor not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.NBTHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.IRegistryObject not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.impl.ItemStackStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.mixin.client.AccessorMinecraft not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.ClientServices not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.ItemOverridesExtension not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.baked.IDelegatingBakedModel not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.RetexturableBlockModel not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.baked.IDataAwareBakedModel not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.context.IModelBakingContext not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.data.IBlockModelData not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientModelHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.effects.IBlockClientEffects not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.effects.ClientEffectUtils not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.IModelSpecificationLoader not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.IModelSpecification not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.renderable.CompositeModelRenderable$PartBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.UnbakedGeometryHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.IModelBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.texture.UnitTextureAtlasSprite not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.SimpleModelSpecification not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.vertices.QuadBakingVertexConsumer not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.TransformUtil not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.renderable.CompositeModelRenderable not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.renderable.CompositeModelRenderable$Builder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.INetworkHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.IInventoryBlockEntity not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IInventoryHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.IPlatformInventoryStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.IBlockEntityWithModelData not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.ILoaderRegistry not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.data.IModelDataBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.RegistryProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.locking.StorageUtil not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.ExtraPropertyBlock not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.effects.ServerEffectUtils not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.block.IPlantSustainable not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IConditionHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.DyeHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IEventHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.UseBlockEvent not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.creative.CreativeTabItems not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.IItemStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.inventory.slot.SlotStorageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Blocks not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.item.ExtraPropertyItem not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.INetworkHelper$MessageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.INetworkHelper$MessageBoundSide not found in MC 1.21.1
+  - com.grim3212.assorted.lib.dist.Dist not found in MC 1.21.1
+  - com.grim3212.assorted.lib.dist.DistExecutor not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.data.IModelDataKey not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.ConfigurationType not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IConfigHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.IConfigurationBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockLootProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Items not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.conditions.ConditionalRecipeProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.conditions.LibConditionProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.inventory.ForgePlatformInventoryStorageHandlerUnsided not found in MC 1.21.1
+
+Missing Methods
+  - net.minecraft.client.Minecraft.getFrameTime() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.vertex() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.color() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.uv() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.overlayCoords() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.uv2() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.normal() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.endVertex() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.VertexConsumer.color() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.Tesselator.getBuilder() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.BufferBuilder.begin() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.BufferBuilder.vertex() not found in MC 1.21.1
+  - com.mojang.blaze3d.vertex.BufferBuilder.end() not found in MC 1.21.1
+  - net.minecraft.network.chat.Component$Serializer.fromJson() not found in MC 1.21.1
+  - net.minecraft.network.chat.Component$Serializer.toJson() not found in MC 1.21.1
+  - net.minecraft.network.FriendlyByteBuf.readComponent() not found in MC 1.21.1
+  - net.minecraft.network.FriendlyByteBuf.writeComponent() not found in MC 1.21.1
+  - net.minecraft.world.level.block.SimpleWaterloggedBlock.canPlaceLiquid() not found in MC 1.21.1
+  - net.minecraft.world.item.crafting.Ingredient.toJson() not found in MC 1.21.1
+  - net.minecraft.advancements.Advancement$Builder.serializeToJson() not found in MC 1.21.1
+  - net.minecraft.advancements.Advancement$Builder.getCriteria() not found in MC 1.21.1
+
+Missing Constructors
+  - net.minecraft.data.loot.LootTableProvider.<init> with 3 params not found in MC 1.21.1
+

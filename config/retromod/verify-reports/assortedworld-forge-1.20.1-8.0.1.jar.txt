@@ -1,0 +1,45 @@
+Retromod transform check
+
+Mod:     assortedworld-forge-1.20.1-8.0.1.jar
+Target:  MC 1.21.1
+Time:    2026-10-12 21:56:50
+Result:  needs review
+
+Found 28 issue(s):
+
+Missing Classes
+  - com.grim3212.assorted.lib.platform.Services not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IPlatformHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeBiomeTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeWorldGenProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.IRegistryObject not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.ClientServices not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.ILoaderRegistry not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.RegistryProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IWorldGenHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Biomes not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.creative.CreativeTabItems not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.ConfigurationType not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IConfigHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.IConfigurationBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBiomeTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockLootProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Blocks not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibWorldGenProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.conditions.ConditionalRecipeProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Items not found in MC 1.21.1
+
+Missing Methods
+  - net.minecraft.nbt.NbtUtils.readBlockPos() not found in MC 1.21.1
+
+Missing Fields
+  - net.minecraft.world.item.enchantment.Enchantments.BLOCK_FORTUNE not found in MC 1.21.1
+
+Missing Constructors
+  - net.minecraft.data.loot.LootTableProvider.<init> with 3 params not found in MC 1.21.1
+

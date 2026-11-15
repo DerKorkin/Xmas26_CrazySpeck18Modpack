@@ -1,0 +1,101 @@
+Retromod transform check
+
+Mod:     assortedtools-forge-1.20.1-10.0.3.jar
+Target:  MC 1.21.1
+Time:    2026-10-12 21:56:47
+Result:  needs review
+
+Found 84 issue(s):
+
+Missing Classes
+  - com.grim3212.assorted.lib.mixin.item.ArmorMaterialsMixin not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Items not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.Services not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IPlatformHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.ForgeItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.ILoaderRegistry not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.IRegistryObject not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.INetworkHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.ItemOverridesExtension not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.context.IModelBakingContext not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IFluidManager not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.fluid.FluidInformation not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.IModelSpecificationLoader not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.IModelSpecification not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.RenderTypeGroup not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.ClientServices not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientModelHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientFluidHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.fluid.IFluidVariantHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.state.SimpleModelState not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.loaders.context.SimpleModelBakingContext$SimpleModelBakingContextBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.CombiningModel$Baked not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.UnbakedGeometryHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.CombiningModel$Baked$Builder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.QuadTransformers not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.model.IQuadTransformer not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IKeyBindingHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IClientHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.client.render.IBEWLR not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IConditionHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.enchantment.LibEnchantment not found in MC 1.21.1
+  - com.grim3212.assorted.lib.registry.RegistryProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.NBTHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.mixin.entity.EntityAccessor not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.AnvilUpdatedEvent not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.OnDropStacksEvent not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.CorrectToolForDropEvent not found in MC 1.21.1
+  - net.minecraft.world.level.storage.loot.entries.LootTableReference not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.LootTableModifyEvent not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.LootTableModifyEvent$LootTableModificationContext not found in MC 1.21.1
+  - com.grim3212.assorted.lib.events.EntityInteractEvent not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.creative.CreativeTabItems not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.item.IItemExtraProperties not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.item.IItemEnchantmentCondition not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.item.ExtraPropertyHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.mixin.item.ArmorItemAccessor not found in MC 1.21.1
+  - com.grim3212.assorted.lib.mixin.item.DiggerItemAccessor not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.ILevelPropertyAccessor not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.ItemUtil not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.INetworkHelper$MessageHandler not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.INetworkHelper$MessageBoundSide not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.IConfigurationBuilder not found in MC 1.21.1
+  - com.grim3212.assorted.lib.config.ConfigurationType not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IConfigHelper not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibBlockTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.util.LibCommonTags$Blocks not found in MC 1.21.1
+  - net.minecraft.world.level.storage.loot.functions.SetNbtFunction not found in MC 1.21.1
+  - com.grim3212.assorted.lib.data.LibItemTagProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.conditions.ConditionalRecipeProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.core.conditions.LibConditionProvider not found in MC 1.21.1
+  - com.grim3212.assorted.lib.platform.services.IEventHelper not found in MC 1.21.1
+
+Missing Methods
+  - net.minecraft.world.level.block.Block.use() not found in MC 1.21.1
+  - net.minecraft.world.item.ItemStack.setHoverName() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.EnchantmentHelper.getEnchantments() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.EnchantmentHelper.getLoyalty() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.EnchantmentHelper.getDamageBonus() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.EnchantmentHelper.doPostHurtEffects() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.EnchantmentHelper.doPostDamageEffects() not found in MC 1.21.1
+  - net.minecraft.client.model.geom.ModelPart.render() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.Enchantment.isTradeable() not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.Enchantment.isDiscoverable() not found in MC 1.21.1
+  - net.minecraft.world.level.block.BucketPickup.pickupBlock() not found in MC 1.21.1
+  - net.minecraft.world.level.block.LiquidBlockContainer.canPlaceLiquid() not found in MC 1.21.1
+  - net.minecraft.server.MinecraftServer.getLootData() not found in MC 1.21.1
+  - net.minecraft.world.level.block.entity.DispenserBlockEntity.addItem() not found in MC 1.21.1
+  - net.minecraft.world.item.Item$Properties.defaultDurability() not found in MC 1.21.1
+  - net.minecraft.world.item.Tier.getLevel() not found in MC 1.21.1
+  - net.minecraft.network.chat.Component$Serializer.fromJson() not found in MC 1.21.1
+
+Missing Fields
+  - net.minecraft.world.level.block.Blocks.GRASS not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.Enchantment.category not found in MC 1.21.1
+
+Missing Constructors
+  - net.minecraft.data.loot.LootTableProvider.<init> with 3 params not found in MC 1.21.1
+  - net.minecraft.world.item.enchantment.Enchantment.<init> with 3 params not found in MC 1.21.1
+  - net.minecraft.world.entity.projectile.AbstractArrow.<init> with 3 params not found in MC 1.21.1
+

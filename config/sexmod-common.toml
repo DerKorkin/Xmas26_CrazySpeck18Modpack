@@ -1,0 +1,4 @@
+#Generate the mod's structures, goblin halls and wild Kobold tribes in new chunks
+shouldGenBuildings = true
+#Let the Bee, Allie and Galath player-girl forms fly (original ei.ag)
+allowFlying = true

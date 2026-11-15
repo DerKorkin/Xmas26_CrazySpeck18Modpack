@@ -1,0 +1,16 @@
+#Jiggle physics: chests, butts, tails and ponytails swing and bounce with the girls' motion
+jigglePhysics = true
+#How strongly they jiggle during scenes (1 = default, 0 = none)
+# Default: 1.0
+# Range: 0.0 ~ 3.0
+jiggleStrength = 1.0
+#How much of that they jiggle outside scenes, walking and standing around dressed (0 = not at all,
+#1 = as much as in scenes)
+# Default: 0.0
+# Range: 0.0 ~ 1.0
+jiggleOutsideScenes = 0.0
+#Show the link to the mod's Discord in the title screen's top-left corner
+showDiscordLink = true
+#Say in chat, once per game, when a newer version of the mod is out (the Mods menu marks it either way;
+#NeoForge's own versionCheck setting in config/fml.toml turns the check off completely)
+updateNotice = true

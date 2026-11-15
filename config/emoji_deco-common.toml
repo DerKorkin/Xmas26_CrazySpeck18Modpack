@@ -1,0 +1,20 @@
+#Enable rich text formatting in chat messages
+enableChat = true
+#Enable rich text formatting on signs
+enableSigns = true
+#Enable rich text formatting in item names (tooltips)
+enableItemNames = true
+#Enable rich text formatting in entity name tags
+enableEntityNames = true
+#Enable rich text formatting in written books
+enableBooks = true
+#Enable rich text formatting in titles, subtitles, and action bar
+enableGui = true
+#Allow emoji_deco:fetch_url to make HTTP requests.
+#Actual domains are controlled by allowed_domains in each resource pack's url_allowlist.json.
+#Set to false to disable all URL fetching regardless of resource pack settings.
+enableUrlFetch = true
+#Extra domains the player personally trusts, in addition to resource pack allow lists.
+#Supports exact match ("example.com") and wildcard subdomain ("*.example.com").
+#Only takes effect when enableUrlFetch = true.
+additionalAllowedDomains = []

@@ -1,0 +1,15 @@
+Retromod transform check
+
+Mod:     Jade-1.21.1-NeoForge-15.10.6.jar
+Target:  MC 1.21.1
+Time:    2026-10-12 22:00:54
+Result:  needs review
+
+Found 2 issue(s):
+
+Missing Classes
+  - snownee.jade.test.ExamplePlugin not found in MC 1.21.1
+
+Missing Methods
+  - net.minecraft.server.MinecraftServer.c() not found in MC 1.21.1
+

@@ -1,0 +1,5 @@
+# Retromod fuzzy-resolver report: one row per distinct unresolved reference; NEAR rows are shim-bridge candidates
+# kind	band	score	owner	name	descriptor	candidateOwner	candidateName	candidateDescriptor
+METHOD	SUPPRESSED	85	com/mojang/blaze3d/systems/RenderSystem	setShaderTexture	(ILnet/minecraft/class_2960;)V	com/mojang/blaze3d/systems/RenderSystem	setShaderTexture	(ILakr;)V
+METHOD	AUTO	85	net/minecraft/server/MinecraftServer	execute	(Ljava/lang/Runnable;)V	net/minecraft/server/MinecraftServer	c	(Ljava/lang/Runnable;)V
+METHOD	SUPPRESSED	85	com/mojang/blaze3d/systems/RenderSystem	setShaderTexture	(ILnet/minecraft/resources/ResourceLocation;)V	com/mojang/blaze3d/systems/RenderSystem	setShaderTexture	(ILakr;)V
