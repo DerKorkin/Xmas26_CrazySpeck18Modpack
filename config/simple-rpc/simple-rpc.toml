@@ -87,7 +87,7 @@
 		#The Activity type to use for this RPC. Valid types are: PLAYING, STREAMING, LISTENING, WATCHING, CUSTOM, COMPETING
 		type = "PLAYING"
 		#The first line of text under the app name
-		description = "Playing on {{server.name}} with {{server.players.count}} players"
+		description = "Playing online omg"
 		#The second line of text under the app name
 		state = "CrazySpeck 18"
 		#The Asset ID or URLs of images to randomly use for the large image
