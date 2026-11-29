@@ -1,0 +1,29 @@
+[parts]
+	#Set this to false to turn off assortedboomerangs. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedboomerangs = true
+	#Set this to false to turn off assortedbuckets. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedbuckets = true
+	#Set this to false to turn off assortedgearsets. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedgearsets = true
+	#Set this to false to turn off assortedhammers. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedhammers = true
+	#Set this to false to turn off assortedmachetes. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedmachetes = true
+	#Set this to false to turn off assortedmultitools. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedmultitools = true
+	#Set this to false to turn off assortedpokeball. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedpokeball = true
+	#Set this to false to turn off assortedportableworkbench. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedportableworkbench = true
+	#Set this to false to turn off assortedshears. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedshears = true
+	#Set this to false to turn off assortedstaffs. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedstaffs = false
+	#Set this to false to turn off assortedsuits. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedsuits = true
+	#Set this to false to turn off assortedthrowingspears. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedthrowingspears = true
+	#Set this to false to turn off assortedultimatefist. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedultimatefist = true
+	#Set this to false to turn off assortedwands. Its items leave the creative menu and its recipes, manual chapters, world generation and spawns stop. Anything already in a world stays.
+	assortedwands = false

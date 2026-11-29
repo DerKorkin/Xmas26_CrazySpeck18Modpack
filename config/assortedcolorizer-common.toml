@@ -1,0 +1,11 @@
+[colorizer]
+	#Set this to true if the colorizer brush should consume a block when using them
+	colorizerConsumeBlock = false
+	#Set this to the amount of blocks that a brush will be able to colorize after grabbing a block
+	# Default: 16
+	# Range: 1 ~ 400
+	colorizerBrushCount = 16
+	#Set this to determine how smooth all of the different slopes collision boxes should be
+	# Default: 2
+	# Range: 1 ~ 20
+	shapeSmoothness = 2
